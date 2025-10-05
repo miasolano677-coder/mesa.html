@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Сайт о столах (Mesas)</title>
+</head>
+<body>
+    <h1>Добро пожаловать на сайт о столах</h1>
+    <p>Здесь вы найдете информацию о различных типах столов для дома и офиса.</p>
+    
+    <h2>Базовая таблица: Типы столов</h2>
+    <table border="1">
+        <tr>
+            <th>Тип стола</th>
+            <th>Цена (руб)</th>
+            <th>Количество</th>
+        </tr>
+        <tr>
+            <td>Кухонный стол</td>
+            <td>5000</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>Офисный стол</td>
+            <td>8000</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Журнальный стол</td>
+            <td>3000</td>
+            <td>15</td>
+        </tr>
+    </table>
+
+    <h2>Таблица с оформлением: Цвета и границы</h2>
+    <table border="2" cellspacing="5" bordercolor="#00ff00" bgcolor="#f0f8ff">
+        <caption>Таблица о столах с улучшенным видом</caption>
+        <tr>
+            <th>Тип стола</th>
+            <th>Цена (руб)</th>
+            <th>Количество</th>
+        </tr>
+        <tr bgcolor="#ffff00">
+            <td>Кухонный стол</td>
+            <td>5000</td>
+            <td>10</td>
+        </tr>
+        <tr bgcolor="#ffcccc">
+            <td>Офисный стол</td>
+            <td>8000</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Журнальный стол</td>
+            <td>3000</td>
+            <td>15</td>
+        </tr>
+    </table>
+
+    <h2>Таблица с группировкой: Группы столбцов и строк</h2>
+    <table border="1">
+        <colgroup span="1" style="background-color: #ff0000;"></colgroup>
+        <colgroup span="2" style="background-color: #00ff00;">
+        <thead>
+            <tr>
+                <th>Тип стола</th>
+                <th>Цена (руб)</th>
+                <th>Количество</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Кухонный стол</td>
+                <td>5000</td>
+                <td>10</td>
+            </tr>
+            <tr>
+                <td>Офисный стол</td>
+                <td>8000</td>
+                <td>5</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3" align="center">Общий итог: 15 столов на 13000 руб</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <h2>Таблица с выравниванием и слиянием: Размеры и позиция</h2>
+    <table border="1" width="50%" cellpadding="10">
+        <tr>
+            <td rowspan="3" width="200" valign="top" align="left">Описание: Этот стол идеален для кухни. Дерево, 4 ножки.</td>
+            <th>Кухонный стол</th>
+            <td>5000 руб</td>
+        </tr>
+        <tr>
+            <th>Офисный стол</th>
+            <td align="right" valign="bottom">8000 руб</td>
+        </tr>
+        <tr>
+            <th colspan="2">Журнальный стол (слияние)</th>
+        </tr>
+    </table>
+
+    <h2>Вложенная таблица: Детали стола</h2>
+    <table border="1" align="left" width="400">
+        <tr>
+            <td>Основная информация</td>
+            <td>
+                <table border="1" bgcolor="#ffffcc" width="100%">
+                    <tr>
+                        <th>Материал</th>
+                        <td>Дерево</td>
+                    </tr>
+                    <tr>
+                        <th>Размер</th>
+                        <td>120x80 см</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">Текст обтекает таблицу слева.</td>
+        </tr>
+    </table>
+    <p>Этот текст обтекает таблицу. <br clear="left">После этого - нет.</p>
+    
+</body>
+</html>
